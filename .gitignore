@@ -2,3 +2,4 @@ work.noindex/
 work.noindex/*
 results/
 __pycache__/
+latency/workloads/.build/
