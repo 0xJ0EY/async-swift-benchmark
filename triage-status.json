@@ -1,0 +1,1127 @@
+{
+  "generated": "2026-11-03",
+  "notes": [
+    "Skipped: logic-pro-mcp, substation, codexbar and typeflux timed out or ran out of memory before, so they were not re-triaged",
+    "The suite and covered times are of 3 rounds in debug, next to other work on the machine, so only large effects show"
+  ],
+  "description": "Triage of the 40 candidate projects: the time of their test suites (debug, `swift test --no-parallel`, all test bundles together) and why each one can't be benchmarked yet, if it can't. For a usable project, `coverage` has the tests that run the lines the transformation changed and their time, `covered_s`.",
+  "tool": "async-swift feature/resolve-tool-behavior at 8cd4727",
+  "counts": {
+    "usable": 11,
+    "tool crashes": 0,
+    "tool times out": 1,
+    "tool changes behaviour": 1,
+    "original tests fail": 7,
+    "original not benchmarkable": 9,
+    "environment": 7
+  },
+  "projects": [
+    {
+      "name": "codexkit",
+      "repository": "https://github.com/timazed/CodexKit",
+      "commit": "061b3724c34d48e510b2acde70bd3b2d9fff7d2b",
+      "group": "ai-generated",
+      "stars": 30,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 829,
+        "baseline": {
+          "median_s": 127.93,
+          "range_s": [
+            125.282,
+            132.657
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 129.928,
+          "range_s": [
+            128.76,
+            144.023
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 167,
+        "tests": 829,
+        "covered_s": {
+          "baseline_median_s": 71.72,
+          "transformed_median_s": 72.282,
+          "median_change_pct": 0.78,
+          "ci95_pct": [
+            -2.36,
+            7.76
+          ],
+          "mann_whitney_p": 0.663
+        }
+      }
+    },
+    {
+      "name": "kwwk",
+      "repository": "https://github.com/EYHN/kwwk",
+      "commit": "b2c8b4a95f6c314034a2d955023bedda7bb19053",
+      "group": "macos-app",
+      "stars": 123,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 2285,
+        "baseline": {
+          "median_s": 103.55,
+          "range_s": [
+            103.303,
+            103.572
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 103.393,
+          "range_s": [
+            103.35,
+            103.455
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 545,
+        "tests": 2285,
+        "covered_s": {
+          "baseline_median_s": 31.119,
+          "transformed_median_s": 30.942,
+          "median_change_pct": -0.57,
+          "ci95_pct": [
+            -0.75,
+            0.61
+          ],
+          "mann_whitney_p": 0.663
+        }
+      }
+    },
+    {
+      "name": "kaset",
+      "repository": "https://github.com/sozercan/kaset",
+      "commit": "6a20e60c5dfd552a22e84f36daeef53f94f1ee41",
+      "group": "macos-app",
+      "stars": 1758,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 3603,
+        "baseline": {
+          "median_s": 100.914,
+          "range_s": [
+            100.609,
+            105.314
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 101.45,
+          "range_s": [
+            100.539,
+            102.151
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 106,
+        "tests": 3603,
+        "covered_s": {
+          "baseline_median_s": 2.802,
+          "transformed_median_s": 2.849,
+          "median_change_pct": 1.67,
+          "ci95_pct": [
+            -0.51,
+            2.81
+          ],
+          "mann_whitney_p": 0.19
+        }
+      }
+    },
+    {
+      "name": "open-agent-sdk-swift",
+      "repository": "https://github.com/terryso/open-agent-sdk-swift",
+      "commit": "8838877e0fb32f83102cbbb553f5bdb27df346d5",
+      "group": "ai-generated",
+      "stars": 29,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 6066,
+        "baseline": {
+          "median_s": 77.49,
+          "range_s": [
+            75.893,
+            78.129
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 75.057,
+          "range_s": [
+            74.783,
+            75.611
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 48,
+        "tests": 6066,
+        "covered_s": {
+          "baseline_median_s": 2.441,
+          "transformed_median_s": 2.445,
+          "median_change_pct": 0.16,
+          "ci95_pct": [
+            -6.38,
+            5.51
+          ],
+          "mann_whitney_p": 1.0
+        }
+      }
+    },
+    {
+      "name": "swift-nio",
+      "repository": "https://github.com/apple/swift-nio",
+      "commit": "2f58d8ef84438d6517fc78bcea2f8527e3c72936",
+      "group": "library",
+      "stars": 8501,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 2772,
+        "baseline": {
+          "median_s": 68.92,
+          "range_s": [
+            68.407,
+            70.654
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 69.023,
+          "range_s": [
+            67.926,
+            70.04
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 12,
+        "tests": 2772,
+        "covered_s": {
+          "baseline_median_s": 0.011,
+          "transformed_median_s": 0.011,
+          "median_change_pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            0.0
+          ],
+          "mann_whitney_p": 1.0
+        }
+      }
+    },
+    {
+      "name": "vapor",
+      "repository": "https://github.com/vapor/vapor",
+      "commit": "271f04df6b6831f1723d552b044730d969f1ecb6",
+      "group": "library",
+      "stars": 26180,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 537,
+        "baseline": {
+          "median_s": 58.643,
+          "range_s": [
+            58.642,
+            58.651
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 58.624,
+          "range_s": [
+            58.571,
+            58.718
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 46,
+        "tests": 537,
+        "covered_s": {
+          "baseline_median_s": 1.232,
+          "transformed_median_s": 1.245,
+          "median_change_pct": 1.07,
+          "ci95_pct": [
+            -2.13,
+            1.73
+          ],
+          "mann_whitney_p": 1.0
+        }
+      }
+    },
+    {
+      "name": "swiftmail",
+      "repository": "https://github.com/Cocoanetics/SwiftMail",
+      "commit": "d16534fbd609feab8c467f4bbd2999c0582278f9",
+      "group": "library",
+      "stars": 90,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 1022,
+        "baseline": {
+          "median_s": 38.762,
+          "range_s": [
+            38.618,
+            38.782
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 38.673,
+          "range_s": [
+            38.661,
+            38.698
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 0,
+        "tests": 1022,
+        "covered_s": null
+      }
+    },
+    {
+      "name": "imsg",
+      "repository": "https://github.com/openclaw/imsg",
+      "commit": "5af52a029b3d027cc064f16ead5ed60b888febfb",
+      "group": "macos-app",
+      "stars": 1277,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 855,
+        "baseline": {
+          "median_s": 18.503,
+          "range_s": [
+            18.502,
+            18.669
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 18.534,
+          "range_s": [
+            18.407,
+            18.59
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 20,
+        "tests": 855,
+        "covered_s": {
+          "baseline_median_s": 0.345,
+          "transformed_median_s": 0.35,
+          "median_change_pct": 1.67,
+          "ci95_pct": [
+            -1.58,
+            12.61
+          ],
+          "mann_whitney_p": 0.663
+        }
+      }
+    },
+    {
+      "name": "swift-sdk",
+      "repository": "https://github.com/modelcontextprotocol/swift-sdk",
+      "commit": "727175f35c8a0554d9d61c372d4d0da48ebc8b91",
+      "group": "library",
+      "stars": 1459,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 579,
+        "baseline": {
+          "median_s": 17.366,
+          "range_s": [
+            17.257,
+            17.446
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 17.26,
+          "range_s": [
+            17.099,
+            17.35
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 3,
+        "tests": 579,
+        "covered_s": {
+          "baseline_median_s": 0.111,
+          "transformed_median_s": 0.116,
+          "median_change_pct": 3.96,
+          "ci95_pct": [
+            -0.85,
+            6.87
+          ],
+          "mann_whitney_p": 0.383
+        }
+      }
+    },
+    {
+      "name": "swiftbash",
+      "repository": "https://github.com/Cocoanetics/SwiftBash",
+      "commit": "37349e9e24489b9b0208cd4d2719a09ee577e246",
+      "group": "ai-generated",
+      "stars": 47,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 2209,
+        "baseline": {
+          "median_s": 8.526,
+          "range_s": [
+            8.451,
+            8.742
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 8.617,
+          "range_s": [
+            8.572,
+            8.643
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 1656,
+        "tests": 2209,
+        "covered_s": {
+          "baseline_median_s": 7.144,
+          "transformed_median_s": 7.189,
+          "median_change_pct": 0.63,
+          "ci95_pct": [
+            -1.08,
+            2.33
+          ],
+          "mann_whitney_p": 0.663
+        }
+      }
+    },
+    {
+      "name": "mailfoundation",
+      "repository": "https://github.com/migueldeicaza/MailFoundation",
+      "commit": "c8da372a0fdf8c8b8e8323925481ba56d2dbd64b",
+      "group": "library",
+      "stars": 39,
+      "triage_status": "usable",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 824,
+        "baseline": {
+          "median_s": 1.588,
+          "range_s": [
+            1.55,
+            1.598
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 1.571,
+          "range_s": [
+            1.565,
+            1.578
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": null,
+      "coverage": {
+        "tests_running_changed_lines": 0,
+        "tests": 824,
+        "covered_s": null
+      }
+    },
+    {
+      "name": "skipstone",
+      "repository": "https://github.com/skiptools/skipstone",
+      "commit": "84a9722dc88388684c2b9d47d9e923e0effab9bd",
+      "group": "library",
+      "stars": 106,
+      "triage_status": "transform_failed",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 943,
+        "failed": 0,
+        "baseline": {
+          "median_s": 10.965,
+          "range_s": [
+            10.757,
+            14.403
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": {
+        "kind": "tool times out",
+        "location": null,
+        "reason": "the transformation takes longer than 15 minutes"
+      }
+    },
+    {
+      "name": "asc-mcp",
+      "repository": "https://github.com/zelentsov-dev/asc-mcp",
+      "commit": "54e27a44b93107596addcaf15e868fa83e8ccf31",
+      "group": "ai-generated",
+      "stars": 57,
+      "triage_status": "transformed_tests_fail",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 1982,
+        "baseline": {
+          "median_s": 39.01,
+          "range_s": [
+            38.961,
+            39.241
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 39.23,
+          "range_s": [
+            39.11,
+            39.344
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": {
+        "kind": "tool changes behaviour",
+        "bug": "cancellation confined to the child task",
+        "location": null,
+        "reason": "BuildUploadsWorker+Handlers.swift:762: the request runs in an `async let`, so cancelling the current task only cancels the child",
+        "failing_tests": [
+          "BuildUploadsDirectContractTests.cancellationAfterPreflight()"
+        ]
+      }
+    },
+    {
+      "name": "macparakeet",
+      "repository": "https://github.com/moona3k/macparakeet",
+      "commit": "be0e5737ccc3624563c42f940dc389fd574dd229",
+      "group": "macos-app",
+      "stars": 544,
+      "triage_status": "baseline_tests_fail",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 8563,
+        "baseline": {
+          "median_s": 499.38,
+          "range_s": [
+            498.817,
+            499.488
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 499.064,
+          "range_s": [
+            498.638,
+            499.491
+          ],
+          "runs": 2
+        }
+      },
+      "blocked_by": {
+        "kind": "original tests fail",
+        "location": null,
+        "reason": "the original test suite fails without the tool",
+        "failing_tests": [
+          "MacParakeetTests.AppleIntelligenceLiveAPITests.testAvailabilityMappingMatchesFoundationModels",
+          "MacParakeetTests.TranscriptTimestampedLayoutSmokeTests.testCancelledFindDoesNotRefineAfterCardHop",
+          "MacParakeetTests.TranscriptTimestampedLayoutSmokeTests.testFindRevealsFirstEffectiveSegmentInsideTallLazyCard",
+          "MacParakeetTests.TranscriptTimestampedLayoutSmokeTests.testFindRevealsFirstLegacySegmentInsideTallLazyCard"
+        ]
+      }
+    },
+    {
+      "name": "piswift",
+      "repository": "https://github.com/xibbon/PiSwift",
+      "commit": "f8696524cf41ca0a7f42f5b230eafa443daececd",
+      "group": "ai-generated",
+      "stars": 84,
+      "triage_status": "transform_failed",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 4965,
+        "failed": 13,
+        "baseline": {
+          "median_s": 286.396,
+          "range_s": [
+            284.995,
+            291.747
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": {
+        "kind": "original tests fail",
+        "location": null,
+        "reason": "the original test suite fails without the tool",
+        "failing_tests": [
+          "PiSwiftCodingAgentTests.createAgentSessionCanSelectExtensionRegisteredDefaultModel()",
+          "PiSwiftCodingAgentTests.createAgentSessionLoadsResourcesDiscoveredByExtension()",
+          "PiSwiftCodingAgentTests.discoverAndLoadExtensionsCanSkipProjectExtensions()",
+          "PiSwiftCodingAgentTests.reloadAddsExtensionToolToAgentRoster()",
+          "PiSwiftCodingAgentTests.reloadExtensionsEndToEndViaCreateAgentSession()",
+          "PiSwiftCodingAgentTests.reloadRemovesToolWhenExtensionDeleted()",
+          "PiSwiftDurableTests.D4SharedFileCloseoutTests.eitherLanguageMigratesFrozenSchemaOneForTheOtherReader(backend:)",
+          "PiSwiftDurableTests.D4SharedFileCloseoutTests.v140FilesHaveEqualRecordsInBothDirections(backend:)",
+          "PiSwiftDurableTests.D4SharedFileResumeTests.parkedFilesStayParkedUntilRetryTask(backend:)",
+          "PiSwiftDurableTests.D4SharedFileResumeTests.retryAndPollFilesResumeFromStoredDeadlines(backend:)"
+        ]
+      },
+      "tool_crash": {
+        "location": "Sources/AnalysisCore/Parser/Runners/LocalsAndParamsRunner.swift:366",
+        "reason": "TODO: Implement the rest of expr to type: nil"
+      }
+    },
+    {
+      "name": "swiftscript",
+      "repository": "https://github.com/Cocoanetics/SwiftScript",
+      "commit": "ab0a95b504007d6feb52c8ebfaf2dfaaa2aecc9b",
+      "group": "ai-generated",
+      "stars": 69,
+      "triage_status": "baseline_tests_fail",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 580,
+        "baseline": {
+          "median_s": 38.787,
+          "range_s": [
+            38.659,
+            39.059
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 38.721,
+          "range_s": [
+            38.657,
+            38.982
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": {
+        "kind": "original tests fail",
+        "location": null,
+        "reason": "the original test suite fails without the tool",
+        "failing_tests": [
+          "SwiftScriptInterpreterTests.ProbeConformanceTests.probeMatchesStockSwift(_:)"
+        ]
+      }
+    },
+    {
+      "name": "anylanguagemodel",
+      "repository": "https://github.com/huggingface/AnyLanguageModel",
+      "commit": "926344766c581fe31752724a479622b93fac9bc0",
+      "group": "library",
+      "stars": 915,
+      "triage_status": "baseline_tests_fail",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 951,
+        "baseline": {
+          "median_s": 12.014,
+          "range_s": [
+            11.996,
+            12.084
+          ],
+          "runs": 3
+        },
+        "transformed": {
+          "median_s": 12.006,
+          "range_s": [
+            11.973,
+            12.023
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": {
+        "kind": "original tests fail",
+        "location": null,
+        "reason": "the original test suite fails without the tool",
+        "failing_tests": [
+          "AnyLanguageModelTests.OllamaLanguageModelTests.basicResponse()",
+          "AnyLanguageModelTests.OllamaLanguageModelTests.conversationContext()",
+          "AnyLanguageModelTests.OllamaLanguageModelTests.dynamicSchemaResponse()",
+          "AnyLanguageModelTests.OllamaLanguageModelTests.dynamicSchemaStreaming()",
+          "AnyLanguageModelTests.OllamaLanguageModelTests.multimodalWithImageData()",
+          "AnyLanguageModelTests.OllamaLanguageModelTests.multimodalWithImageURL()",
+          "AnyLanguageModelTests.OllamaLanguageModelTests.streaming()",
+          "AnyLanguageModelTests.OllamaLanguageModelTests.streamingString()",
+          "AnyLanguageModelTests.OllamaLanguageModelTests.streamingStructured()",
+          "AnyLanguageModelTests.OllamaLanguageModelTests.structuredResponse()"
+        ]
+      }
+    },
+    {
+      "name": "discordbm",
+      "repository": "https://github.com/DiscordBM/DiscordBM",
+      "commit": "b01d40baf434cc968b113ff44c9eecd40bfb6e9e",
+      "group": "library",
+      "stars": 130,
+      "triage_status": "no_changes",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 90,
+        "failed": 0,
+        "baseline": {
+          "median_s": 6.101,
+          "range_s": [
+            5.88,
+            6.166
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": {
+        "kind": "original tests fail",
+        "location": null,
+        "reason": "the original test suite fails without the tool",
+        "failing_tests": []
+      }
+    },
+    {
+      "name": "swift-homomorphic-encryption",
+      "repository": "https://github.com/apple/swift-homomorphic-encryption",
+      "commit": "b52efa60098d4603bc92ae7c4ad745e5395b14b3",
+      "group": "library",
+      "stars": 654,
+      "triage_status": "baseline_tests_fail",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 0,
+        "baseline": null,
+        "transformed": null
+      },
+      "blocked_by": {
+        "kind": "original tests fail",
+        "location": null,
+        "reason": "the original test suite fails without the tool",
+        "failing_tests": []
+      }
+    },
+    {
+      "name": "soto",
+      "repository": "https://github.com/soto-project/soto",
+      "commit": "3475b5baf331d3f3ba91bf8194c973f6e48f6b22",
+      "group": "library",
+      "stars": 989,
+      "triage_status": "baseline_tests_fail",
+      "suite": {
+        "source": "triage benchmark (debug, 3 rounds)",
+        "tests": 0,
+        "baseline": null,
+        "transformed": null
+      },
+      "blocked_by": {
+        "kind": "original tests fail",
+        "location": null,
+        "reason": "the original test suite fails without the tool",
+        "failing_tests": []
+      }
+    },
+    {
+      "name": "elementary",
+      "repository": "https://github.com/elementary-swift/elementary",
+      "commit": "a565afcb8d70d9b54d06cedc4f4c61944501768f",
+      "group": "library",
+      "stars": 403,
+      "triage_status": "no_changes",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 155,
+        "failed": 0,
+        "baseline": {
+          "median_s": 0.046,
+          "range_s": [
+            0.045,
+            0.046
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": {
+        "kind": "original not benchmarkable",
+        "location": null,
+        "reason": "the original suite takes less than 1 s"
+      }
+    },
+    {
+      "name": "foundationmodelsagent",
+      "repository": "https://github.com/rudrankriyam/FoundationModelsAgent",
+      "commit": "4bc5676bb25b78d691cbcca4b8c2f98d430eaba7",
+      "group": "ai-generated",
+      "stars": 40,
+      "triage_status": "baseline_build_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "original not benchmarkable",
+        "location": null,
+        "reason": "the original doesn't build"
+      }
+    },
+    {
+      "name": "swift-tui",
+      "repository": "https://github.com/SwiftTUI/swift-tui",
+      "commit": "a94e02790b46c07f4e7b749e236946e90e058266",
+      "group": "ai-generated",
+      "stars": 26,
+      "triage_status": "transform_failed",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 0,
+        "failed": 0,
+        "baseline": null
+      },
+      "blocked_by": {
+        "kind": "original not benchmarkable",
+        "location": null,
+        "reason": "the original suite takes longer than 15 minutes in debug"
+      }
+    },
+    {
+      "name": "logic-pro-mcp",
+      "repository": "https://github.com/MongLong0214/logic-pro-mcp",
+      "commit": "5c9f3151191495916f7c646fad6be58801495b10",
+      "group": "ai-generated",
+      "stars": 52,
+      "triage_status": "transform_failed",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 0,
+        "failed": 0,
+        "baseline": null
+      },
+      "blocked_by": {
+        "kind": "original not benchmarkable",
+        "location": null,
+        "reason": "the original suite takes longer than 15 minutes in debug"
+      },
+      "tool_crash": {
+        "location": "Sources/AnalysisCore/Parser/Runners/LocalsAndParamsRunner.swift:366",
+        "reason": "TODO: Implement the rest of expr to type: \\Evidence.outputPortAfter"
+      }
+    },
+    {
+      "name": "codexbar",
+      "repository": "https://github.com/steipete/CodexBar",
+      "commit": "897bff31731bb4b21b105f6e8bf4c32a8a8bf095",
+      "group": "macos-app",
+      "stars": 19751,
+      "triage_status": "transform_failed",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 279,
+        "failed": 0,
+        "baseline": null
+      },
+      "blocked_by": {
+        "kind": "original not benchmarkable",
+        "location": null,
+        "reason": "the original suite takes longer than 15 minutes in debug"
+      },
+      "tool_crash": {
+        "location": "Sources/AnalysisCore/Parser/Runners/Util/FunctionNames.swift:616",
+        "reason": "PANIC: Unhandled type definition: ProcessSnapshotFetchOutcome?"
+      }
+    },
+    {
+      "name": "typeflux",
+      "repository": "https://github.com/mylxsw/typeflux",
+      "commit": "a17f51f703fbd7412a8e4d40953a822d50501ed3",
+      "group": "macos-app",
+      "stars": 329,
+      "triage_status": "transform_failed",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 5020,
+        "failed": 18,
+        "baseline": null
+      },
+      "blocked_by": {
+        "kind": "original not benchmarkable",
+        "location": null,
+        "reason": "the original suite takes longer than 15 minutes in debug"
+      },
+      "tool_crash": {
+        "location": "Sources/AnalysisCore/Parser/Runners/LocalsAndParamsRunner.swift:366",
+        "reason": "TODO: Implement the rest of expr to type: nil"
+      }
+    },
+    {
+      "name": "kanban-code",
+      "repository": "https://github.com/langwatch/kanban-code",
+      "commit": "0f32f17af49bcc4b8e99d6c2b8c49371d0be47df",
+      "group": "macos-app",
+      "stars": 301,
+      "triage_status": "baseline_build_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "original not benchmarkable",
+        "location": null,
+        "reason": "the original doesn't build"
+      }
+    },
+    {
+      "name": "enviouswispr",
+      "repository": "https://github.com/saurabhav88/EnviousWispr",
+      "commit": "9eb519b201aefc488b4514be48122f50b8b24eee",
+      "group": "macos-app",
+      "stars": 59,
+      "triage_status": "baseline_build_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "original not benchmarkable",
+        "location": null,
+        "reason": "the original doesn't build"
+      }
+    },
+    {
+      "name": "ghosthub",
+      "repository": "https://github.com/kenn-io/ghosthub",
+      "commit": "bfdc4a7a3384e62f64d01db9c5bdcb707e864f49",
+      "group": "macos-app",
+      "stars": 47,
+      "triage_status": "baseline_build_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "original not benchmarkable",
+        "location": null,
+        "reason": "the original doesn't build"
+      }
+    },
+    {
+      "name": "honeycrisp",
+      "repository": "https://github.com/unixpickle/honeycrisp",
+      "commit": "0016cad22f163daf8b2cd0b46a1a25ca6a6b6e08",
+      "group": "library",
+      "stars": 33,
+      "triage_status": "baseline_build_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "environment",
+        "location": null,
+        "reason": "the original doesn't build: needs the Metal toolchain"
+      }
+    },
+    {
+      "name": "swarm",
+      "repository": "https://github.com/christopherkarani/Swarm",
+      "commit": "3c5101d26bff28f63c55278f6b5fcf24e5f4c6e0",
+      "group": "ai-generated",
+      "stars": 561,
+      "triage_status": "baseline_build_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "environment",
+        "location": null,
+        "reason": "the original doesn't build: needs the Metal toolchain"
+      }
+    },
+    {
+      "name": "swift-ai-sdk",
+      "repository": "https://github.com/teunlao/swift-ai-sdk",
+      "commit": "4e0230a06092583c4dd541071b1ce8e181821bf9",
+      "group": "ai-generated",
+      "stars": 147,
+      "triage_status": "baseline_build_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "environment",
+        "location": null,
+        "reason": "the original doesn't build: a test expression the compiler can't type-check in reasonable time"
+      }
+    },
+    {
+      "name": "agentrunkit",
+      "repository": "https://github.com/Tom-Ryder/AgentRunKit",
+      "commit": "a7ac823ca42d4ecff386a83c10a44a97bd391cdb",
+      "group": "ai-generated",
+      "stars": 28,
+      "triage_status": "baseline_build_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "environment",
+        "location": null,
+        "reason": "the original doesn't build: needs the Metal toolchain (mlx-swift shaders)"
+      }
+    },
+    {
+      "name": "substation",
+      "repository": "https://github.com/cloudnull/substation",
+      "commit": "018d352d795c8255ffcb873fc2fa805a3801622b",
+      "group": "ai-generated",
+      "stars": 48,
+      "triage_status": "transform_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "environment",
+        "location": null,
+        "reason": "the original doesn't build: `waddstr` is only available in macOS 15.0 or newer"
+      }
+    },
+    {
+      "name": "omniwm",
+      "repository": "https://github.com/BarutSRB/OmniWM",
+      "commit": "dfff63b775035d32efa04b7d500eb7d6008050c9",
+      "group": "macos-app",
+      "stars": 2369,
+      "triage_status": "prepare_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "environment",
+        "location": null,
+        "reason": "needs Swift tools 6.5, the installed toolchain is 6.4.2"
+      }
+    },
+    {
+      "name": "sim-use",
+      "repository": "https://github.com/lycorp-jp/sim-use",
+      "commit": "c02295edfd2f442249b869096dda3dc7bfcd308d",
+      "group": "macos-app",
+      "stars": 1162,
+      "triage_status": "prepare_failed",
+      "suite": null,
+      "blocked_by": {
+        "kind": "environment",
+        "location": null,
+        "reason": "binary targets (FBControlCore, FBSimulatorControl) must be built locally first"
+      }
+    },
+    {
+      "name": "swift-jobs",
+      "repository": "https://github.com/hummingbird-project/swift-jobs",
+      "commit": "75853cd596b2b3da8ca80c721cbc8d51f2c09af5",
+      "group": "library",
+      "stars": 52,
+      "triage_status": "no_changes",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 69,
+        "failed": 0,
+        "baseline": {
+          "median_s": 17.244,
+          "range_s": [
+            16.568,
+            17.258
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": {
+        "kind": "no_changes",
+        "location": null,
+        "reason": "error: swift-jobs: the transformation changed nothing, so there is nothing to compare"
+      }
+    },
+    {
+      "name": "swift-async-algorithms",
+      "repository": "https://github.com/apple/swift-async-algorithms",
+      "commit": "cbde9aed744bc058974e6bd5c0367ca55a6bf97c",
+      "group": "library",
+      "stars": 3698,
+      "triage_status": "no_changes",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 361,
+        "failed": 0,
+        "baseline": {
+          "median_s": 16.575,
+          "range_s": [
+            16.128,
+            16.7
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": {
+        "kind": "no_changes",
+        "location": null,
+        "reason": "error: swift-async-algorithms: the transformation changed nothing, so there is nothing to compare"
+      }
+    },
+    {
+      "name": "swift-llbuild2",
+      "repository": "https://github.com/apple/swift-llbuild2",
+      "commit": "5df227f70fd027b03acee9af12b230f5812355db",
+      "group": "library",
+      "stars": 306,
+      "triage_status": "no_changes",
+      "suite": {
+        "source": "baseline pass (debug, 3 runs, original only)",
+        "tests": 357,
+        "failed": 0,
+        "baseline": {
+          "median_s": 16.068,
+          "range_s": [
+            15.964,
+            16.176
+          ],
+          "runs": 3
+        }
+      },
+      "blocked_by": {
+        "kind": "no_changes",
+        "location": null,
+        "reason": "error: swift-llbuild2: the transformation changed nothing, so there is nothing to compare"
+      }
+    },
+    {
+      "name": "grpc-swift-2",
+      "repository": "https://github.com/grpc/grpc-swift-2",
+      "commit": "e31eb485c4575e0dbed3d1925e24084f755ac6e8",
+      "group": "library",
+      "stars": 142,
+      "triage_status": "no_changes",
+      "suite": null,
+      "blocked_by": {
+        "kind": "no_changes",
+        "location": null,
+        "reason": "error: grpc-swift-2: the transformation changed nothing, so there is nothing to compare"
+      }
+    }
+  ]
+}

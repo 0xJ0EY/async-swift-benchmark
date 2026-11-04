@@ -1,0 +1,835 @@
+[
+  {
+    "name": "vapor",
+    "source": "https://github.com/vapor/vapor.git",
+    "commit": "271f04df6b6831f1723d552b044730d969f1ecb6",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 26180,
+      "adjacent_awaits": 25,
+      "tests": 1270,
+      "async_tests": 756,
+      "src_loc": 20709,
+      "deps": 26,
+      "system_frameworks": [],
+      "branch": "vapor4"
+    }
+  },
+  {
+    "name": "swift-nio",
+    "source": "https://github.com/apple/swift-nio.git",
+    "commit": "2f58d8ef84438d6517fc78bcea2f8527e3c72936",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 8501,
+      "adjacent_awaits": 39,
+      "tests": 2927,
+      "async_tests": 602,
+      "src_loc": 114820,
+      "deps": 6,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "grpc-swift-2",
+    "source": "https://github.com/grpc/grpc-swift-2.git",
+    "commit": "e31eb485c4575e0dbed3d1925e24084f755ac6e8",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 142,
+      "adjacent_awaits": 24,
+      "tests": 357,
+      "async_tests": 121,
+      "src_loc": 21869,
+      "deps": 2,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-sdk",
+    "source": "https://github.com/modelcontextprotocol/swift-sdk.git",
+    "commit": "727175f35c8a0554d9d61c372d4d0da48ebc8b91",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 1459,
+      "adjacent_awaits": 19,
+      "tests": 1152,
+      "async_tests": 483,
+      "src_loc": 15593,
+      "deps": 5,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-async-algorithms",
+    "source": "https://github.com/apple/swift-async-algorithms.git",
+    "commit": "cbde9aed744bc058974e6bd5c0367ca55a6bf97c",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 3698,
+      "adjacent_awaits": 14,
+      "tests": 452,
+      "async_tests": 355,
+      "src_loc": 19354,
+      "deps": 2,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-homomorphic-encryption",
+    "source": "https://github.com/apple/swift-homomorphic-encryption.git",
+    "commit": "b52efa60098d4603bc92ae7c4ad745e5395b14b3",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 654,
+      "adjacent_awaits": 72,
+      "tests": 324,
+      "async_tests": 40,
+      "src_loc": 40195,
+      "deps": 10,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "soto",
+    "source": "https://github.com/soto-project/soto.git",
+    "commit": "3475b5baf331d3f3ba91bf8194c973f6e48f6b22",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 989,
+      "adjacent_awaits": 74,
+      "tests": 124,
+      "async_tests": 90,
+      "src_loc": 2971151,
+      "deps": 2,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-llbuild2",
+    "source": "https://github.com/apple/swift-llbuild2.git",
+    "commit": "5df227f70fd027b03acee9af12b230f5812355db",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 306,
+      "adjacent_awaits": 11,
+      "tests": 358,
+      "async_tests": 104,
+      "src_loc": 16919,
+      "deps": 8,
+      "system_frameworks": [
+        "SwiftUI"
+      ]
+    }
+  },
+  {
+    "name": "swift-jobs",
+    "source": "https://github.com/hummingbird-project/swift-jobs.git",
+    "commit": "75853cd596b2b3da8ca80c721cbc8d51f2c09af5",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 52,
+      "adjacent_awaits": 17,
+      "tests": 146,
+      "async_tests": 96,
+      "src_loc": 4125,
+      "deps": 7,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "anylanguagemodel",
+    "source": "https://github.com/huggingface/AnyLanguageModel.git",
+    "commit": "926344766c581fe31752724a479622b93fac9bc0",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 915,
+      "adjacent_awaits": 16,
+      "tests": 1123,
+      "async_tests": 501,
+      "src_loc": 29119,
+      "deps": 9,
+      "system_frameworks": [
+        "AppKit"
+      ]
+    }
+  },
+  {
+    "name": "mailfoundation",
+    "source": "https://github.com/migueldeicaza/MailFoundation.git",
+    "commit": "c8da372a0fdf8c8b8e8323925481ba56d2dbd64b",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 39,
+      "adjacent_awaits": 88,
+      "tests": 828,
+      "async_tests": 299,
+      "src_loc": 52314,
+      "deps": 2,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swiftmail",
+    "source": "https://github.com/Cocoanetics/SwiftMail.git",
+    "commit": "d16534fbd609feab8c467f4bbd2999c0582278f9",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 90,
+      "adjacent_awaits": 83,
+      "tests": 1400,
+      "async_tests": 461,
+      "src_loc": 29853,
+      "deps": 9,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "discordbm",
+    "source": "https://github.com/DiscordBM/DiscordBM.git",
+    "commit": "b01d40baf434cc968b113ff44c9eecd40bfb6e9e",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 130,
+      "adjacent_awaits": 88,
+      "tests": 138,
+      "async_tests": 66,
+      "src_loc": 27743,
+      "deps": 8,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "skipstone",
+    "source": "https://github.com/skiptools/skipstone.git",
+    "commit": "84a9722dc88388684c2b9d47d9e923e0effab9bd",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 106,
+      "adjacent_awaits": 45,
+      "tests": 992,
+      "async_tests": 907,
+      "src_loc": 54833,
+      "deps": 5,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "elementary",
+    "source": "https://github.com/elementary-swift/elementary.git",
+    "commit": "a565afcb8d70d9b54d06cedc4f4c61944501768f",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 403,
+      "adjacent_awaits": 20,
+      "tests": 284,
+      "async_tests": 194,
+      "src_loc": 5649,
+      "deps": 0,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "honeycrisp",
+    "source": "https://github.com/unixpickle/honeycrisp.git",
+    "commit": "0016cad22f163daf8b2cd0b46a1a25ca6a6b6e08",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 33,
+      "adjacent_awaits": 220,
+      "tests": 78,
+      "async_tests": 76,
+      "src_loc": 16531,
+      "deps": 4,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "open-agent-sdk-swift",
+    "source": "https://github.com/terryso/open-agent-sdk-swift.git",
+    "commit": "8838877e0fb32f83102cbbb553f5bdb27df346d5",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 29,
+      "adjacent_awaits": 340,
+      "tests": 6078,
+      "async_tests": 2037,
+      "src_loc": 49061,
+      "deps": 4,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "piswift",
+    "source": "https://github.com/xibbon/PiSwift.git",
+    "commit": "f8696524cf41ca0a7f42f5b230eafa443daececd",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 84,
+      "adjacent_awaits": 291,
+      "tests": 4968,
+      "async_tests": 2975,
+      "src_loc": 149874,
+      "deps": 3,
+      "system_frameworks": [
+        "AppKit"
+      ]
+    }
+  },
+  {
+    "name": "swarm",
+    "source": "https://github.com/christopherkarani/Swarm.git",
+    "commit": "3c5101d26bff28f63c55278f6b5fcf24e5f4c6e0",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 561,
+      "adjacent_awaits": 99,
+      "tests": 3343,
+      "async_tests": 1706,
+      "src_loc": 95065,
+      "deps": 10,
+      "system_frameworks": [
+        "AVFoundation",
+        "Speech",
+        "SwiftUI"
+      ]
+    }
+  },
+  {
+    "name": "swift-ai-sdk",
+    "source": "https://github.com/teunlao/swift-ai-sdk.git",
+    "commit": "4e0230a06092583c4dd541071b1ce8e181821bf9",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 147,
+      "adjacent_awaits": 70,
+      "tests": 4649,
+      "async_tests": 3409,
+      "src_loc": 139509,
+      "deps": 1,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "agentrunkit",
+    "source": "https://github.com/Tom-Ryder/AgentRunKit.git",
+    "commit": "a7ac823ca42d4ecff386a83c10a44a97bd391cdb",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 28,
+      "adjacent_awaits": 19,
+      "tests": 2316,
+      "async_tests": 1116,
+      "src_loc": 21462,
+      "deps": 2,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "codexkit",
+    "source": "https://github.com/timazed/CodexKit.git",
+    "commit": "061b3724c34d48e510b2acde70bd3b2d9fff7d2b",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 30,
+      "adjacent_awaits": 71,
+      "tests": 829,
+      "async_tests": 698,
+      "src_loc": 44160,
+      "deps": 2,
+      "system_frameworks": [
+        "AppKit"
+      ]
+    }
+  },
+  {
+    "name": "foundationmodelsagent",
+    "source": "https://github.com/rudrankriyam/FoundationModelsAgent.git",
+    "commit": "4bc5676bb25b78d691cbcca4b8c2f98d430eaba7",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 40,
+      "adjacent_awaits": 50,
+      "tests": 250,
+      "async_tests": 194,
+      "src_loc": 15774,
+      "deps": 3,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "asc-mcp",
+    "source": "https://github.com/zelentsov-dev/asc-mcp.git",
+    "commit": "54e27a44b93107596addcaf15e868fa83e8ccf31",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 57,
+      "adjacent_awaits": 24,
+      "tests": 1993,
+      "async_tests": 1437,
+      "src_loc": 102037,
+      "deps": 1,
+      "system_frameworks": [
+        "AVFoundation"
+      ]
+    }
+  },
+  {
+    "name": "swiftbash",
+    "source": "https://github.com/Cocoanetics/SwiftBash.git",
+    "commit": "37349e9e24489b9b0208cd4d2719a09ee577e246",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 47,
+      "adjacent_awaits": 11,
+      "tests": 2211,
+      "async_tests": 1831,
+      "src_loc": 51824,
+      "deps": 5,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swiftscript",
+    "source": "https://github.com/Cocoanetics/SwiftScript.git",
+    "commit": "ab0a95b504007d6feb52c8ebfaf2dfaaa2aecc9b",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 69,
+      "adjacent_awaits": 10,
+      "tests": 592,
+      "async_tests": 556,
+      "src_loc": 44970,
+      "deps": 2,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-tui",
+    "source": "https://github.com/SwiftTUI/swift-tui.git",
+    "commit": "a94e02790b46c07f4e7b749e236946e90e058266",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 26,
+      "adjacent_awaits": 26,
+      "tests": 10137,
+      "async_tests": 1032,
+      "src_loc": 220263,
+      "deps": 4,
+      "system_frameworks": [
+        "AppKit"
+      ]
+    }
+  },
+  {
+    "name": "logic-pro-mcp",
+    "source": "https://github.com/MongLong0214/logic-pro-mcp.git",
+    "commit": "5c9f3151191495916f7c646fad6be58801495b10",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 52,
+      "adjacent_awaits": 307,
+      "tests": 9996,
+      "async_tests": 5069,
+      "src_loc": 164587,
+      "deps": 3,
+      "system_frameworks": [
+        "AVFoundation",
+        "AppKit",
+        "ApplicationServices"
+      ]
+    }
+  },
+  {
+    "name": "substation",
+    "source": "https://github.com/cloudnull/substation.git",
+    "commit": "018d352d795c8255ffcb873fc2fa805a3801622b",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "ai-generated",
+      "stars": 48,
+      "adjacent_awaits": 224,
+      "tests": 464,
+      "async_tests": 131,
+      "src_loc": 151196,
+      "deps": 1,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "codexbar",
+    "source": "https://github.com/steipete/CodexBar.git",
+    "commit": "897bff31731bb4b21b105f6e8bf4c32a8a8bf095",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 19751,
+      "adjacent_awaits": 188,
+      "tests": 14857,
+      "async_tests": 88,
+      "src_loc": 332027,
+      "deps": 8,
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "SwiftUI"
+      ]
+    }
+  },
+  {
+    "name": "macparakeet",
+    "source": "https://github.com/moona3k/macparakeet.git",
+    "commit": "be0e5737ccc3624563c42f940dc389fd574dd229",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 544,
+      "adjacent_awaits": 228,
+      "tests": 8562,
+      "async_tests": 3156,
+      "src_loc": 234476,
+      "deps": 10,
+      "system_frameworks": [
+        "AVFAudio",
+        "AVFoundation",
+        "AppKit",
+        "ApplicationServices",
+        "CoreAudio",
+        "SwiftUI",
+        "Vision"
+      ]
+    }
+  },
+  {
+    "name": "typeflux",
+    "source": "https://github.com/mylxsw/typeflux.git",
+    "commit": "a17f51f703fbd7412a8e4d40953a822d50501ed3",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 329,
+      "adjacent_awaits": 173,
+      "tests": 10791,
+      "async_tests": 3654,
+      "src_loc": 287701,
+      "deps": 10,
+      "system_frameworks": [
+        "AVFoundation",
+        "AppKit",
+        "ApplicationServices",
+        "CoreAudio",
+        "ScreenCaptureKit",
+        "Speech",
+        "SwiftUI",
+        "Vision"
+      ]
+    }
+  },
+  {
+    "name": "kanban-code",
+    "source": "https://github.com/langwatch/kanban-code.git",
+    "commit": "0f32f17af49bcc4b8e99d6c2b8c49371d0be47df",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 301,
+      "adjacent_awaits": 137,
+      "tests": 3284,
+      "async_tests": 889,
+      "src_loc": 99273,
+      "deps": 3,
+      "system_frameworks": [
+        "AppKit",
+        "SwiftUI"
+      ]
+    }
+  },
+  {
+    "name": "kaset",
+    "source": "https://github.com/sozercan/kaset.git",
+    "commit": "6a20e60c5dfd552a22e84f36daeef53f94f1ee41",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 1758,
+      "adjacent_awaits": 62,
+      "tests": 3843,
+      "async_tests": 1366,
+      "src_loc": 126825,
+      "deps": 1,
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "CoreAudio",
+        "SwiftUI"
+      ]
+    }
+  },
+  {
+    "name": "omniwm",
+    "source": "https://github.com/BarutSRB/OmniWM.git",
+    "commit": "dfff63b775035d32efa04b7d500eb7d6008050c9",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 2369,
+      "adjacent_awaits": 50,
+      "tests": 8385,
+      "async_tests": 1606,
+      "src_loc": 273021,
+      "deps": 1,
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "CoreAudio",
+        "CoreBluetooth",
+        "ScreenCaptureKit",
+        "SwiftUI",
+        "Vision"
+      ]
+    }
+  },
+  {
+    "name": "enviouswispr",
+    "source": "https://github.com/saurabhav88/EnviousWispr.git",
+    "commit": "9eb519b201aefc488b4514be48122f50b8b24eee",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 59,
+      "adjacent_awaits": 130,
+      "tests": 14789,
+      "async_tests": 4805,
+      "src_loc": 322162,
+      "deps": 10,
+      "system_frameworks": [
+        "AVFoundation",
+        "AppKit",
+        "ApplicationServices",
+        "CoreAudio",
+        "Speech",
+        "SwiftUI"
+      ]
+    }
+  },
+  {
+    "name": "kwwk",
+    "source": "https://github.com/EYHN/kwwk.git",
+    "commit": "b2c8b4a95f6c314034a2d955023bedda7bb19053",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 123,
+      "adjacent_awaits": 65,
+      "tests": 2286,
+      "async_tests": 1257,
+      "src_loc": 81424,
+      "deps": 9,
+      "system_frameworks": [
+        "AppKit"
+      ]
+    }
+  },
+  {
+    "name": "ghosthub",
+    "source": "https://github.com/kenn-io/ghosthub.git",
+    "commit": "bfdc4a7a3384e62f64d01db9c5bdcb707e864f49",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 47,
+      "adjacent_awaits": 33,
+      "tests": 2492,
+      "async_tests": 986,
+      "src_loc": 82256,
+      "deps": 2,
+      "system_frameworks": [
+        "AppKit",
+        "SwiftUI"
+      ]
+    }
+  },
+  {
+    "name": "imsg",
+    "source": "https://github.com/openclaw/imsg.git",
+    "commit": "5af52a029b3d027cc064f16ead5ed60b888febfb",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 1277,
+      "adjacent_awaits": 23,
+      "tests": 855,
+      "async_tests": 419,
+      "src_loc": 23047,
+      "deps": 4,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "sim-use",
+    "source": "https://github.com/lycorp-jp/sim-use.git",
+    "commit": "c02295edfd2f442249b869096dda3dc7bfcd308d",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 1162,
+      "adjacent_awaits": 46,
+      "tests": 1784,
+      "async_tests": 426,
+      "src_loc": 38260,
+      "deps": 2,
+      "system_frameworks": [
+        "AVFoundation",
+        "AppKit"
+      ]
+    }
+  }
+]

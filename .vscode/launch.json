@@ -1,0 +1,44 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:async-swift-benchmark}/work.noindex/vapor/transformed",
+            "name": "Debug Development (work.noindex/vapor/transformed)",
+            "target": "Development",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Development (work.noindex/vapor/transformed)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:async-swift-benchmark}/work.noindex/vapor/transformed",
+            "name": "Release Development (work.noindex/vapor/transformed)",
+            "target": "Development",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Development (work.noindex/vapor/transformed)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:async-swift-benchmark}/work.noindex/async-todo-app/transformed",
+            "name": "Debug App (work.noindex/async-todo-app/transformed)",
+            "target": "App",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug App (work.noindex/async-todo-app/transformed)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:async-swift-benchmark}/work.noindex/async-todo-app/transformed",
+            "name": "Release App (work.noindex/async-todo-app/transformed)",
+            "target": "App",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release App (work.noindex/async-todo-app/transformed)"
+        }
+    ]
+}

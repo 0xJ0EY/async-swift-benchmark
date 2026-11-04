@@ -1,0 +1,8 @@
+[
+  {
+    "name": "async-todo-app",
+    "source": "/Users/joey/Projects/async-todo-webapp",
+    "commit": "46b3687e63f667cc43a9fb7b8865aa4928ce04be",
+    "configs": ["debug", "release"]
+  }
+]

@@ -1,0 +1,4 @@
+work.noindex/
+work.noindex/*
+results/
+__pycache__/

@@ -1,0 +1,21 @@
+Test Suite 'All tests' started at 2026-10-29 14:07:46.057.
+Test Suite 'VaporTests.xctest' started at 2026-10-29 14:07:46.058.
+Test Suite 'RouteTests' started at 2026-10-29 14:07:46.058.
+Test Case '-[VaporTests.RouteTests testGet]' started.
+Test Case '-[VaporTests.RouteTests testGet]' passed (0.012 seconds).
+Test Case '-[VaporTests.RouteTests testPost]' started.
+/work/Tests/VaporTests/RouteTests.swift:42: error: -[VaporTests.RouteTests testPost] : XCTAssertEqual failed: ("200 OK") is not equal to ("404 Not Found")
+Test Case '-[VaporTests.RouteTests testPost]' failed (0.034 seconds).
+Test Case '-[VaporTests.RouteTests testSkipped]' started.
+/work/Tests/VaporTests/RouteTests.swift:50: -[VaporTests.RouteTests testSkipped] : Test skipped
+Test Case '-[VaporTests.RouteTests testSkipped]' skipped (0.001 seconds).
+Test Suite 'RouteTests' failed at 2026-10-29 14:07:46.105.
+	 Executed 3 tests, with 1 failure (0 unexpected) in 0.047 (0.047) seconds
+Test Suite 'VaporTests.xctest' failed at 2026-10-29 14:07:46.105.
+	 Executed 3 tests, with 1 failure (0 unexpected) in 0.047 (0.048) seconds
+Test Suite 'All tests' failed at 2026-10-29 14:07:46.105.
+	 Executed 3 tests, with 1 failure (0 unexpected) in 0.047 (0.049) seconds
+􀟈  Test run started.
+􀢄  Test "Test Client Content" recorded an issue at ClientTests.swift:10:5: Expectation failed
+􀢄  Test "Test Client Content" failed after 0.013 seconds with 1 issue.
+􀢄  Test run with 2 tests in 1 suite failed after 0.250 seconds with 1 issue.

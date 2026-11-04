@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="TestResults" errors="0" tests="9" failures="0" skipped="0" time="1.080715292">
+    <testcase classname="VaporTests.AsyncClientTests" name="testClientLogging()" time="0.005614667" />
+    <testcase classname="VaporTests.AsyncClientTests" name="testClientBeforeSend()" time="0.00470325" />
+    <testcase classname="VaporTests.AsyncClientTests" name="clientConfigurationCantBeChangedAfterClientHasBeenUsed()" time="0.004205959" />
+    <testcase classname="VaporTests.AsyncClientTests" name="testClientTimeout()" time="1.006196458" />
+    <testcase classname="VaporTests.AsyncClientTests" name="testClientResponseCodable()" time="0.005334875" />
+    <testcase classname="VaporTests.AsyncClientTests" name="clientConfigurationChange()" time="0.011071583" />
+    <testcase classname="VaporTests.AsyncClientTests" name="testBoilerplateClient()" time="0.031405541" />
+    <testcase classname="VaporTests.AsyncClientTests" name="testClientContent()" time="0.004019084" />
+    <testcase classname="VaporTests.AsyncClientTests" name="testCustomClient()" time="0.006717584" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,89 @@
+Test Suite 'All tests' started at 2026-10-29 14:07:46.057.
+Test Suite 'VaporTests.xctest' started at 2026-10-29 14:07:46.058.
+Test Suite 'ApplicationCreationTests' started at 2026-10-29 14:07:46.058.
+Test Case '-[VaporTests.ApplicationCreationTests testCreateAsyncCustomLogger]' started.
+Test Case '-[VaporTests.ApplicationCreationTests testCreateAsyncCustomLogger]' passed (0.006 seconds).
+Test Case '-[VaporTests.ApplicationCreationTests testCreateAsyncDefaultLogger]' started.
+Test Case '-[VaporTests.ApplicationCreationTests testCreateAsyncDefaultLogger]' passed (0.001 seconds).
+Test Suite 'ApplicationCreationTests' passed at 2026-10-29 14:07:46.065.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.007 (0.007) seconds
+Test Suite 'ApplicationTests' started at 2026-10-29 14:07:46.065.
+Test Case '-[VaporTests.ApplicationTests testApplicationStopFuture]' started.
+2026-10-29T14:07:46+0100 notice codes.vapor.application: [Vapor] Server started on http://127.0.0.1:53621
+Test Case '-[VaporTests.ApplicationTests testApplicationStopFuture]' passed (0.004 seconds).
+Test Case '-[VaporTests.ApplicationTests testApplicationStop]' started.
+2026-10-29T14:07:46+0100 notice codes.vapor.application: [Vapor] Server started on http://127.0.0.1:53622
+Test Case '-[VaporTests.ApplicationTests testApplicationStop]' passed (0.002 seconds).
+Test Case '-[VaporTests.ApplicationTests testAsyncBootDoesNotTriggerLifecycleHandlerMultipleTimes]' started.
+Test Case '-[VaporTests.ApplicationTests testAsyncBootDoesNotTriggerLifecycleHandlerMultipleTimes]' passed (0.001 seconds).
+Test Case '-[VaporTests.ApplicationTests testAsyncKitExport]' started.
+Test Case '-[VaporTests.ApplicationTests testAsyncKitExport]' passed (0.001 seconds).
+[0;36m[ NOTICE ][0m Server started on http://127.0.0.1:54861
+[0;36m[ INFO ][0m GET /echo [request-id: 8180B30C-382F-4EE1-A5A4-AA2C27C5D9EC]
+Test Case '-[VaporTests.WebSocketTests testWebSocketClient]' passed (0.004 seconds).
+Test Case '-[VaporTests.WebSocketTests testWebSocketServer]' started.
+[0;36m[ NOTICE ][0m Server started on http://127.0.0.1:54864
+[0;36m[ INFO ][0m GET /foo [request-id: CA8DA4A6-08CF-42CA-8882-1516158A41A6]
+Test Case '-[VaporTests.WebSocketTests testWebSocketServer]' passed (0.004 seconds).
+Test Suite 'WebSocketTests' passed at 2026-10-29 14:08:45.566.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.015 (0.016) seconds
+Test Suite 'VaporTests.xctest' passed at 2026-10-29 14:08:45.566.
+	 Executed 526 tests, with 0 failures (0 unexpected) in 59.441 (59.508) seconds
+Test Suite 'All tests' passed at 2026-10-29 14:08:45.566.
+	 Executed 526 tests, with 0 failures (0 unexpected) in 59.441 (59.510) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 2084
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Async Client Tests" started.
+􀟈  Suite VaporTestingTests started.
+􀟈  Test "Test Client Timeout" started.
+􀟈  Test "Test Custom Client" started.
+􀟈  Test "Test Client beforeSend()" started.
+􀟈  Test "Test Client Content" started.
+􀟈  Test "TestClient Response Codable" started.
+􀟈  Test "Test Client Content" started.
+􀟈  Test "Test changing the client configuration" started.
+􀟈  Test "Test that the client config can be changed after the client has already been used" started.
+􀟈  Test contentContainerDecode() started.
+􀟈  Test withAppConfiguration() started.
+􀟈  Test "Test Boilerplate Content" started.
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=AD8E4939-D006-46E0-A726-0AAA86017954 [Vapor] POST /decode
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=1520D44D-67D7-4407-8E13-2ABEC32F9C28 [Vapor] GET /hello
+2026-10-29T14:08:45+0100 notice codes.vapor.application: [Vapor] Server started on http://127.0.0.1:54868
+2026-10-29T14:08:45+0100 notice codes.vapor.application: [Vapor] Server started on http://127.0.0.1:54867
+2026-10-29T14:08:45+0100 notice codes.vapor.application: [Vapor] Server started on http://127.0.0.1:54870
+2026-10-29T14:08:45+0100 notice codes.vapor.application: [Vapor] Server started on http://127.0.0.1:54873
+2026-10-29T14:08:45+0100 notice codes.vapor.application: [Vapor] Server started on http://127.0.0.1:54869
+2026-10-29T14:08:45+0100 notice codes.vapor.application: [Vapor] Server started on http://127.0.0.1:54872
+2026-10-29T14:08:45+0100 notice codes.vapor.application: [Vapor] Server started on http://127.0.0.1:54871
+2026-10-29T14:08:45+0100 notice codes.vapor.application: [Vapor] Server started on http://::1:54874
+2026-10-29T14:08:45+0100 notice codes.vapor.application: [Vapor] Server started on http://::1:54875
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=F820482B-34CA-4338-A114-789BFAB34780 [Vapor] POST /decode-bad-header
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=EEB8F469-9D7E-40DC-833C-40A0E43402AE [Vapor] GET /hello
+2026-10-29T14:08:45+0100 notice codes.vapor.application: [Vapor] Server started on http://127.0.0.1:54876
+􁁛  Test withAppConfiguration() passed after 0.006 seconds.
+􁁛  Test "Test Custom Client" passed after 0.007 seconds.
+􁁛  Test contentContainerDecode() passed after 0.007 seconds.
+􁁛  Suite VaporTestingTests passed after 0.008 seconds.
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=D95F6668-B335-4B19-807A-81CE156C89FF [Vapor] GET /foo
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=EA629065-5CB5-4966-9D4C-A4B0CE2C6DE0 [Vapor] GET /redirect
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=990E9870-E619-41BC-A3DB-C2FDFD1DAB30 [Vapor] GET /redirect
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=7F9A294F-1804-4520-80EF-50C76583E9C1 [Vapor] GET /json
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=78D37D42-2605-4599-B4BB-19038C1304BD [Vapor] GET /json
+2026-10-29T14:08:45+0100 warning codes.vapor.application: [Vapor] Cannot modify client configuration after client has been used.
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=4342F41F-624F-4E19-A551-29640C72F516 [Vapor] POST /anything
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=BAF3618B-E195-464B-A747-FA3575ECB842 [Vapor] GET /redirect
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=CC10FA54-3729-4D62-B007-AC407E7738F4 [Vapor] POST /anything
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=1746138B-F7F1-4AB4-8E6C-4B8F59F94A24 [Vapor] GET /status/201
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=04EB8226-5D8F-48B0-B45D-BB1E2B214033 [Vapor] GET /stalling
+􁁛  Test "Test changing the client configuration" passed after 0.012 seconds.
+2026-10-29T14:08:45+0100 info codes.vapor.application: request-id=2D2FC7E8-19A9-4775-9366-087E7673BDD7 [Vapor] GET /status/201
+􁁛  Test "Test that the client config can be changed after the client has already been used" passed after 0.012 seconds.
+􁁛  Test "Test Client beforeSend()" passed after 0.013 seconds.
+􁁛  Test "Test Client Content" passed after 0.013 seconds.
+􁁛  Test "TestClient Response Codable" passed after 0.012 seconds.
+􁁛  Test "Test Client Content" passed after 0.013 seconds.
+􁁛  Test "Test Boilerplate Content" passed after 0.014 seconds.
+􁁛  Test "Test Client Timeout" passed after 1.014 seconds.
+􁁛  Suite "Async Client Tests" passed after 1.014 seconds.
+􁁛  Test run with 11 tests in 2 suites passed after 1.015 seconds.
