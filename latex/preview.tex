@@ -1,0 +1,20 @@
+% A preview of the generated figures and tables: `tectonic -X compile -Z search-path=. latex/preview.tex`, from
+% the root of the benchmark. In the thesis, put the
+% packages in the preamble and \input the files, from the directory that holds `latex/`
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{adjustbox}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[T1]{fontenc}
+\begin{document}
+\input{latex/latency-speedup.tex}
+\input{latex/latency-times.tex}
+\clearpage
+\input{latex/usable.tex}
+\input{latex/overlap.tex}
+\clearpage
+\begingroup\footnotesize\input{latex/triage.tex}\endgroup
+\end{document}

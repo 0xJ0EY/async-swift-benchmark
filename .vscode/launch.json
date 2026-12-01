@@ -39,6 +39,26 @@
             "target": "App",
             "configuration": "release",
             "preLaunchTask": "swift: Build Release App (work.noindex/async-todo-app/transformed)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:async-swift-benchmark}/latency/workloads",
+            "name": "Debug LatencyBench (latency/workloads)",
+            "target": "LatencyBench",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug LatencyBench (latency/workloads)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:async-swift-benchmark}/latency/workloads",
+            "name": "Release LatencyBench (latency/workloads)",
+            "target": "LatencyBench",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release LatencyBench (latency/workloads)"
         }
     ]
 }

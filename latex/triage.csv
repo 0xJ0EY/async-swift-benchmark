@@ -1,0 +1,41 @@
+project,group,stars,repository,commit,outcome,reason,tests,suite_baseline_s,suite_transformed_s
+codexkit,ai-generated,30,https://github.com/timazed/CodexKit,061b3724c34d48e510b2acde70bd3b2d9fff7d2b,usable,,829,127.93,129.928
+kwwk,macos-app,123,https://github.com/EYHN/kwwk,b2c8b4a95f6c314034a2d955023bedda7bb19053,usable,,2285,103.55,103.393
+kaset,macos-app,1758,https://github.com/sozercan/kaset,6a20e60c5dfd552a22e84f36daeef53f94f1ee41,usable,,3603,100.914,101.45
+open-agent-sdk-swift,ai-generated,29,https://github.com/terryso/open-agent-sdk-swift,8838877e0fb32f83102cbbb553f5bdb27df346d5,usable,,6066,77.49,75.057
+swift-nio,library,8501,https://github.com/apple/swift-nio,2f58d8ef84438d6517fc78bcea2f8527e3c72936,usable,,2772,68.92,69.023
+vapor,library,26180,https://github.com/vapor/vapor,271f04df6b6831f1723d552b044730d969f1ecb6,usable,,537,58.643,58.624
+swiftmail,library,90,https://github.com/Cocoanetics/SwiftMail,d16534fbd609feab8c467f4bbd2999c0582278f9,usable,,1022,38.762,38.673
+imsg,macos-app,1277,https://github.com/openclaw/imsg,5af52a029b3d027cc064f16ead5ed60b888febfb,usable,,855,18.503,18.534
+swift-sdk,library,1459,https://github.com/modelcontextprotocol/swift-sdk,727175f35c8a0554d9d61c372d4d0da48ebc8b91,usable,,579,17.366,17.26
+swiftbash,ai-generated,47,https://github.com/Cocoanetics/SwiftBash,37349e9e24489b9b0208cd4d2719a09ee577e246,usable,,2209,8.526,8.617
+mailfoundation,library,39,https://github.com/migueldeicaza/MailFoundation,c8da372a0fdf8c8b8e8323925481ba56d2dbd64b,usable,,824,1.588,1.571
+skipstone,library,106,https://github.com/skiptools/skipstone,84a9722dc88388684c2b9d47d9e923e0effab9bd,tool times out,the transformation takes longer than 15 minutes,943,10.965,
+asc-mcp,ai-generated,57,https://github.com/zelentsov-dev/asc-mcp,54e27a44b93107596addcaf15e868fa83e8ccf31,tool changes behaviour,cancellation confined to the child task,1982,39.01,39.23
+macparakeet,macos-app,544,https://github.com/moona3k/macparakeet,be0e5737ccc3624563c42f940dc389fd574dd229,original tests fail,the original test suite fails without the tool,8563,499.38,499.064
+piswift,ai-generated,84,https://github.com/xibbon/PiSwift,f8696524cf41ca0a7f42f5b230eafa443daececd,original tests fail,the original test suite fails without the tool,4965,286.396,
+swiftscript,ai-generated,69,https://github.com/Cocoanetics/SwiftScript,ab0a95b504007d6feb52c8ebfaf2dfaaa2aecc9b,original tests fail,the original test suite fails without the tool,580,38.787,38.721
+anylanguagemodel,library,915,https://github.com/huggingface/AnyLanguageModel,926344766c581fe31752724a479622b93fac9bc0,original tests fail,the original test suite fails without the tool,951,12.014,12.006
+discordbm,library,130,https://github.com/DiscordBM/DiscordBM,b01d40baf434cc968b113ff44c9eecd40bfb6e9e,original tests fail,the original test suite fails without the tool,90,6.101,
+swift-homomorphic-encryption,library,654,https://github.com/apple/swift-homomorphic-encryption,b52efa60098d4603bc92ae7c4ad745e5395b14b3,original tests fail,the original test suite fails without the tool,,,
+soto,library,989,https://github.com/soto-project/soto,3475b5baf331d3f3ba91bf8194c973f6e48f6b22,original tests fail,the original test suite fails without the tool,,,
+elementary,library,403,https://github.com/elementary-swift/elementary,a565afcb8d70d9b54d06cedc4f4c61944501768f,not benchmarkable,the original suite takes less than 1 s,155,0.046,
+foundationmodelsagent,ai-generated,40,https://github.com/rudrankriyam/FoundationModelsAgent,4bc5676bb25b78d691cbcca4b8c2f98d430eaba7,not benchmarkable,the original doesn't build,,,
+swift-tui,ai-generated,26,https://github.com/SwiftTUI/swift-tui,a94e02790b46c07f4e7b749e236946e90e058266,not benchmarkable,the original suite takes longer than 15 minutes in debug,,,
+logic-pro-mcp,ai-generated,52,https://github.com/MongLong0214/logic-pro-mcp,5c9f3151191495916f7c646fad6be58801495b10,not benchmarkable,the original suite takes longer than 15 minutes in debug,,,
+codexbar,macos-app,19751,https://github.com/steipete/CodexBar,897bff31731bb4b21b105f6e8bf4c32a8a8bf095,not benchmarkable,the original suite takes longer than 15 minutes in debug,279,,
+typeflux,macos-app,329,https://github.com/mylxsw/typeflux,a17f51f703fbd7412a8e4d40953a822d50501ed3,not benchmarkable,the original suite takes longer than 15 minutes in debug,5020,,
+kanban-code,macos-app,301,https://github.com/langwatch/kanban-code,0f32f17af49bcc4b8e99d6c2b8c49371d0be47df,not benchmarkable,the original doesn't build,,,
+enviouswispr,macos-app,59,https://github.com/saurabhav88/EnviousWispr,9eb519b201aefc488b4514be48122f50b8b24eee,not benchmarkable,the original doesn't build,,,
+ghosthub,macos-app,47,https://github.com/kenn-io/ghosthub,bfdc4a7a3384e62f64d01db9c5bdcb707e864f49,not benchmarkable,the original doesn't build,,,
+honeycrisp,library,33,https://github.com/unixpickle/honeycrisp,0016cad22f163daf8b2cd0b46a1a25ca6a6b6e08,environment,the original doesn't build: needs the Metal toolchain,,,
+swarm,ai-generated,561,https://github.com/christopherkarani/Swarm,3c5101d26bff28f63c55278f6b5fcf24e5f4c6e0,environment,the original doesn't build: needs the Metal toolchain,,,
+swift-ai-sdk,ai-generated,147,https://github.com/teunlao/swift-ai-sdk,4e0230a06092583c4dd541071b1ce8e181821bf9,environment,the original doesn't build: a test expression the compiler can't type-check in reasonable time,,,
+agentrunkit,ai-generated,28,https://github.com/Tom-Ryder/AgentRunKit,a7ac823ca42d4ecff386a83c10a44a97bd391cdb,environment,the original doesn't build: needs the Metal toolchain (mlx-swift shaders),,,
+substation,ai-generated,48,https://github.com/cloudnull/substation,018d352d795c8255ffcb873fc2fa805a3801622b,environment,the original doesn't build: `waddstr` is only available in macOS 15.0 or newer,,,
+omniwm,macos-app,2369,https://github.com/BarutSRB/OmniWM,dfff63b775035d32efa04b7d500eb7d6008050c9,environment,"needs Swift tools 6.5, the installed toolchain is 6.4.2",,,
+sim-use,macos-app,1162,https://github.com/lycorp-jp/sim-use,c02295edfd2f442249b869096dda3dc7bfcd308d,environment,"binary targets (FBControlCore, FBSimulatorControl) must be built locally first",,,
+swift-jobs,library,52,https://github.com/hummingbird-project/swift-jobs,75853cd596b2b3da8ca80c721cbc8d51f2c09af5,no changes,the transformation changes nothing,69,17.244,
+swift-async-algorithms,library,3698,https://github.com/apple/swift-async-algorithms,cbde9aed744bc058974e6bd5c0367ca55a6bf97c,no changes,the transformation changes nothing,361,16.575,
+swift-llbuild2,library,306,https://github.com/apple/swift-llbuild2,5df227f70fd027b03acee9af12b230f5812355db,no changes,the transformation changes nothing,357,16.068,
+grpc-swift-2,library,142,https://github.com/grpc/grpc-swift-2,e31eb485c4575e0dbed3d1925e24084f755ac6e8,no changes,the transformation changes nothing,,,

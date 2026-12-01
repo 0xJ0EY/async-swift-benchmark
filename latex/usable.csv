@@ -1,0 +1,12 @@
+project,group,tests,suite_baseline_s,suite_transformed_s,suite_change_pct,covered_tests,covered_baseline_s,covered_transformed_s,covered_change_pct,covered_ci95_low_pct,covered_ci95_high_pct,covered_mann_whitney_p
+codexkit,ai-generated,829,127.93,129.928,1.56,167,71.72,72.282,0.78,-2.36,7.76,0.663
+kwwk,macos-app,2285,103.55,103.393,-0.15,545,31.119,30.942,-0.57,-0.75,0.61,0.663
+kaset,macos-app,3603,100.914,101.45,0.53,106,2.802,2.849,1.67,-0.51,2.81,0.19
+open-agent-sdk-swift,ai-generated,6066,77.49,75.057,-3.14,48,2.441,2.445,0.16,-6.38,5.51,1.0
+swift-nio,library,2772,68.92,69.023,0.15,12,0.011,0.011,0.0,0.0,0.0,1.0
+vapor,library,537,58.643,58.624,-0.03,46,1.232,1.245,1.07,-2.13,1.73,1.0
+swiftmail,library,1022,38.762,38.673,-0.23,0,,,,,,
+imsg,macos-app,855,18.503,18.534,0.17,20,0.345,0.35,1.67,-1.58,12.61,0.663
+swift-sdk,library,579,17.366,17.26,-0.61,3,0.111,0.116,3.96,-0.85,6.87,0.383
+swiftbash,ai-generated,2209,8.526,8.617,1.07,1656,7.144,7.189,0.63,-1.08,2.33,0.663
+mailfoundation,library,824,1.588,1.571,-1.07,0,,,,,,
