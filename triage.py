@@ -7,6 +7,7 @@ doesn't stop the others. The outcome is classified by the furthest phase it reac
     python3 triage.py run                          # every project of candidates.json not triaged yet
     python3 triage.py run --projects swarm vapor   # only these (again, also when already triaged)
     python3 triage.py summary                      # results/triage/summary.{md,json} from what ran so far
+    python3 triage.py functions                    # count the changed function bodies and reordered awaits again
     python3 triage.py baseline                     # only the original suites of the projects that can't be
                                                    # transformed yet, in results/triage/baseline/
 
@@ -24,7 +25,7 @@ import sys
 import time
 from pathlib import Path
 
-from bench import coverage, log, report
+from bench import coverage, functions, log, report
 from bench.config import load_projects
 from bench.parse import parse_run
 from bench.report import read_jsonl
@@ -81,6 +82,7 @@ def classify(results: Path, project: str) -> dict:
         "deterministic": len({r["diff_sha256"] for r in transforms}) == 1,
         "changed_files": len(transforms[-1]["changed_files"]),
     })
+    outcome.update(verify_counts(results, project))
 
     diff = results / "diffs" / f"{project}.diff"
     text = diff.read_text() if diff.exists() else ""
@@ -89,6 +91,9 @@ def classify(results: Path, project: str) -> dict:
     outcome["diff_lines"] = sum(
         1 for line in text.splitlines() if line[:1] in "+-" and not line.startswith(("+++", "---"))
     )
+    # The function bodies the transformation changed and the await-expressions it reordered, see bench/functions.py
+    if (WORK / project / "baseline").exists():
+        outcome.update(functions.changed_functions(text, WORK / project / "baseline"))
 
     builds = {r["variant"]: r for r in read_jsonl(results / "builds.jsonl") if r["project"] == project}
     outcome["build_s"] = {v: round(r["wall_s"], 1) for v, r in builds.items()}
@@ -298,9 +303,54 @@ def covered(args: argparse.Namespace) -> None:
             f"({c['median_change_pct']:+.1f}%, 95% CI {c['ci95_pct'][0]:+.1f}% … {c['ci95_pct'][1]:+.1f}%)")
 
 
-def summary(projects_file: Path) -> None:
+def verify_counts(results: Path, project: str) -> dict:
+    """With `--verify`, the rewritten functions the tool kept and the ones it left as they were because a test failed
+    on them, from the log of its last transformation: `Kept 6 of 8 rewritten functions` and `Reverted <file>:<line>
+    <function>`. Empty without `--verify`"""
+    logs = sorted((results / "logs" / project / "transform").glob("run-*.log"))
+    if not logs:
+        return {}
+    text = logs[-1].read_text(errors="replace")
+    kept = re.search(r"Kept (\d+) of (\d+) rewritten functions", text)
+    if not kept:
+        return {}
+    return {
+        "kept_functions": int(kept.group(1)),
+        "planned_functions": int(kept.group(2)),
+        "reverted": [line.strip() for line in re.findall(r"Reverted (.+)", text)],
+    }
+
+
+def count_functions(outcome: dict, force: bool = False) -> bool:
+    """Adds the function bodies the transformation changed and the await-expressions it reordered to the outcome of a
+    project, from its diff and its original sources in work.noindex, see bench/functions.py. For an outcome of a triage
+    that ran before they were counted. True when it changed the outcome."""
+    if "changed_functions" in outcome and not force:
+        return False
+    diff = Path(outcome.get("results") or "/nonexistent") / "diffs" / f"{outcome['project']}.diff"
+    original = WORK / outcome["project"] / "baseline"
+    if not diff.exists() or not diff.read_text().strip() or not original.exists():
+        return False
+    outcome.update(functions.changed_functions(diff.read_text(), original))
+    return True
+
+
+def summary(projects_file: Path, recount: bool = False) -> None:
     entries = {e["name"]: e for e in json.loads(projects_file.read_text())}
-    outcomes = [json.loads(p.read_text()) for p in sorted(TRIAGE.glob("*.json")) if p.stem != "summary"]
+    outcomes = []
+    for path in sorted(TRIAGE.glob("*.json")):
+        if path.stem == "summary":
+            continue
+        outcome = json.loads(path.read_text())
+        changed = count_functions(outcome, force=recount)
+        # The functions `--verify` kept and left as they were, for an outcome of a triage that ran before they were read
+        if "reverted" not in outcome and outcome.get("results") and Path(outcome["results"]).exists():
+            found = verify_counts(Path(outcome["results"]), outcome["project"])
+            outcome.update(found)
+            changed = changed or bool(found)
+        if changed:
+            path.write_text(json.dumps(outcome, indent=2) + "\n")
+        outcomes.append(outcome)
     order = list(STATUSES)
     outcomes.sort(key=lambda o: (-order.index(o["status"]), o["project"]))
     for outcome in outcomes:
@@ -318,15 +368,18 @@ def summary(projects_file: Path) -> None:
             lines.append(f"- **{status}** ({count}): {STATUSES[status]}")
     lines += [
         "",
-        "| project | group | status | transform s | files | diff lines | tests | suite s (base → transf.) | change |",
-        "|---|---|---|---|---|---|---|---|---|",
+        "| project | group | status | transform s | files | diff lines | functions | reordered awaits | undone | tests "
+        "| suite s (base → transf.) | change |",
+        "|---|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for o in outcomes:
         suite = o.get("suite_s") or {}
         suites = f"{num(suite.get('baseline'), '.2f')} → {num(suite.get('transformed'), '.2f')}" if suite else ""
         lines.append(
             f"| {o['project']} | {o['group'] or ''} | {o['status']} | {num(o.get('transform_s'), '.1f')} "
-            f"| {num(o.get('changed_files'), 'd')} | {num(o.get('diff_lines'), 'd')} | {num(o.get('tests'), 'd')} "
+            f"| {num(o.get('changed_files'), 'd')} | {num(o.get('diff_lines'), 'd')} "
+            f"| {num(o.get('changed_functions'), 'd')} | {num(o.get('reordered_awaits'), 'd')} "
+            f"| {num(len(o['reverted']) if 'reverted' in o else None, 'd')} | {num(o.get('tests'), 'd')} "
             f"| {suites} | {num(o.get('change_pct'), '+.1f')}{'%' if 'change_pct' in o else ''} |"
         )
     # Why each project that didn't get to the tests stopped, e.g. the panic of the tool, see `crash` in its outcome
@@ -341,7 +394,7 @@ def summary(projects_file: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("command", choices=["run", "summary", "baseline", "coverage"])
+    parser.add_argument("command", choices=["run", "summary", "baseline", "coverage", "functions"])
     parser.add_argument("--projects-file", type=Path, default=ROOT / "candidates.json")
     parser.add_argument("--projects", nargs="+", help="only these projects, also when already triaged")
     parser.add_argument("--rounds", type=int, default=3, help="measured rounds per variant (default: 3)")
@@ -363,6 +416,11 @@ def main() -> None:
 
     if args.command == "coverage":
         covered(args)
+        return
+
+    if args.command == "functions":
+        # Counts the changed function bodies and reordered awaits of every outcome again, then the summary
+        summary(args.projects_file, recount=True)
         return
 
     if args.command == "baseline":

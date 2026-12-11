@@ -1,0 +1,390 @@
+[
+  {
+    "name": "codexkit",
+    "source": "https://github.com/timazed/CodexKit.git",
+    "commit": "061b3724c34d48e510b2acde70bd3b2d9fff7d2b",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 30,
+      "adjacent_awaits": 71,
+      "tests": 829,
+      "async_tests": 698,
+      "src_loc": 44160,
+      "deps": 2,
+      "system_frameworks": [
+        "AppKit"
+      ]
+    }
+  },
+  {
+    "name": "kwwk",
+    "source": "https://github.com/EYHN/kwwk.git",
+    "commit": "b2c8b4a95f6c314034a2d955023bedda7bb19053",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 123,
+      "adjacent_awaits": 65,
+      "tests": 2286,
+      "async_tests": 1257,
+      "src_loc": 81424,
+      "deps": 9,
+      "system_frameworks": [
+        "AppKit"
+      ]
+    }
+  },
+  {
+    "name": "kaset",
+    "source": "https://github.com/sozercan/kaset.git",
+    "commit": "6a20e60c5dfd552a22e84f36daeef53f94f1ee41",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 1758,
+      "adjacent_awaits": 62,
+      "tests": 3843,
+      "async_tests": 1366,
+      "src_loc": 126825,
+      "deps": 1,
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "CoreAudio",
+        "SwiftUI"
+      ]
+    }
+  },
+  {
+    "name": "open-agent-sdk-swift",
+    "source": "https://github.com/terryso/open-agent-sdk-swift.git",
+    "commit": "8838877e0fb32f83102cbbb553f5bdb27df346d5",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 29,
+      "adjacent_awaits": 340,
+      "tests": 6078,
+      "async_tests": 2037,
+      "src_loc": 49061,
+      "deps": 4,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-nio",
+    "source": "https://github.com/apple/swift-nio.git",
+    "commit": "2f58d8ef84438d6517fc78bcea2f8527e3c72936",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 8501,
+      "adjacent_awaits": 39,
+      "tests": 2927,
+      "async_tests": 602,
+      "src_loc": 114820,
+      "deps": 6,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "vapor",
+    "source": "https://github.com/vapor/vapor.git",
+    "commit": "271f04df6b6831f1723d552b044730d969f1ecb6",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 26180,
+      "adjacent_awaits": 25,
+      "tests": 1270,
+      "async_tests": 756,
+      "src_loc": 20709,
+      "deps": 26,
+      "system_frameworks": [],
+      "branch": "vapor4"
+    }
+  },
+  {
+    "name": "swiftmail",
+    "source": "https://github.com/Cocoanetics/SwiftMail.git",
+    "commit": "d16534fbd609feab8c467f4bbd2999c0582278f9",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 90,
+      "adjacent_awaits": 83,
+      "tests": 1400,
+      "async_tests": 461,
+      "src_loc": 29853,
+      "deps": 9,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "imsg",
+    "source": "https://github.com/openclaw/imsg.git",
+    "commit": "5af52a029b3d027cc064f16ead5ed60b888febfb",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 1277,
+      "adjacent_awaits": 23,
+      "tests": 855,
+      "async_tests": 419,
+      "src_loc": 23047,
+      "deps": 4,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-sdk",
+    "source": "https://github.com/modelcontextprotocol/swift-sdk.git",
+    "commit": "727175f35c8a0554d9d61c372d4d0da48ebc8b91",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 1459,
+      "adjacent_awaits": 19,
+      "tests": 1152,
+      "async_tests": 483,
+      "src_loc": 15593,
+      "deps": 5,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swiftbash",
+    "source": "https://github.com/Cocoanetics/SwiftBash.git",
+    "commit": "37349e9e24489b9b0208cd4d2719a09ee577e246",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 47,
+      "adjacent_awaits": 11,
+      "tests": 2211,
+      "async_tests": 1831,
+      "src_loc": 51824,
+      "deps": 5,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "mailfoundation",
+    "source": "https://github.com/migueldeicaza/MailFoundation.git",
+    "commit": "c8da372a0fdf8c8b8e8323925481ba56d2dbd64b",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 39,
+      "adjacent_awaits": 88,
+      "tests": 828,
+      "async_tests": 299,
+      "src_loc": 52314,
+      "deps": 2,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "skipstone",
+    "source": "https://github.com/skiptools/skipstone.git",
+    "commit": "84a9722dc88388684c2b9d47d9e923e0effab9bd",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 106,
+      "adjacent_awaits": 45,
+      "tests": 992,
+      "async_tests": 907,
+      "src_loc": 54833,
+      "deps": 5,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "asc-mcp",
+    "source": "https://github.com/zelentsov-dev/asc-mcp.git",
+    "commit": "63b2183a900cb8263a8fe9d09396769baf3f09c1",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "macos-app",
+      "stars": 57,
+      "adjacent_awaits": 24,
+      "tests": 1993,
+      "async_tests": 1437,
+      "src_loc": 102037,
+      "deps": 1,
+      "system_frameworks": [
+        "AVFoundation"
+      ],
+      "original_commit": "54e27a44b93107596addcaf15e868fa83e8ccf31",
+      "updated": "the test fixture of pricingSummaryReadsSchedulePricesByTerritory expired on 2026-12-01 at the original commit; upstream moved it to 2099-12-01"
+    }
+  },
+  {
+    "name": "elementary",
+    "source": "https://github.com/elementary-swift/elementary.git",
+    "commit": "a565afcb8d70d9b54d06cedc4f4c61944501768f",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 403,
+      "adjacent_awaits": 20,
+      "tests": 284,
+      "async_tests": 194,
+      "src_loc": 5649,
+      "deps": 0,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-jobs",
+    "source": "https://github.com/hummingbird-project/swift-jobs.git",
+    "commit": "75853cd596b2b3da8ca80c721cbc8d51f2c09af5",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 52,
+      "adjacent_awaits": 17,
+      "tests": 146,
+      "async_tests": 96,
+      "src_loc": 4125,
+      "deps": 7,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-async-algorithms",
+    "source": "https://github.com/apple/swift-async-algorithms.git",
+    "commit": "cbde9aed744bc058974e6bd5c0367ca55a6bf97c",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 3698,
+      "adjacent_awaits": 14,
+      "tests": 452,
+      "async_tests": 355,
+      "src_loc": 19354,
+      "deps": 2,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-llbuild2",
+    "source": "https://github.com/apple/swift-llbuild2.git",
+    "commit": "5df227f70fd027b03acee9af12b230f5812355db",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 306,
+      "adjacent_awaits": 11,
+      "tests": 358,
+      "async_tests": 104,
+      "src_loc": 16919,
+      "deps": 8,
+      "system_frameworks": [
+        "SwiftUI"
+      ]
+    }
+  },
+  {
+    "name": "grpc-swift-2",
+    "source": "https://github.com/grpc/grpc-swift-2.git",
+    "commit": "e31eb485c4575e0dbed3d1925e24084f755ac6e8",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 142,
+      "adjacent_awaits": 24,
+      "tests": 357,
+      "async_tests": 121,
+      "src_loc": 21869,
+      "deps": 2,
+      "system_frameworks": []
+    }
+  },
+  {
+    "name": "swift-async-operations",
+    "source": "https://github.com/mtj0928/swift-async-operations.git",
+    "commit": "5ee33ce3b4e59e6aa9b1dfe95f1623bd142efa7b",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 58,
+      "selected": "select_projects.py",
+      "seed": 20261201
+    }
+  },
+  {
+    "name": "fastcsv",
+    "source": "https://github.com/wombat2k/FastCSV.git",
+    "commit": "da3467049a12475e1a2aac0614cf67031f06dd7a",
+    "configs": [
+      "debug",
+      "release"
+    ],
+    "_meta": {
+      "group": "library",
+      "stars": 12,
+      "selected": "select_projects.py",
+      "seed": 20261201
+    }
+  }
+]

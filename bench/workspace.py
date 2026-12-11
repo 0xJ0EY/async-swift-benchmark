@@ -85,7 +85,9 @@ def prepare(project: Project, variants: list[str], log_dir: Path) -> str:
             directory.parent.mkdir(parents=True, exist_ok=True)
             output(["git", "clone", "--quiet", project.source, str(directory)])
 
-        wanted = output(["git", "rev-parse", f"{project.commit}^{{commit}}"], cwd=directory, check=False)
+        # `--verify --quiet` prints nothing for a commit the copy doesn't have yet, e.g. one newer than the clone, where
+        # a plain `rev-parse` would print the argument itself and the fetch below would be skipped
+        wanted = output(["git", "rev-parse", "--verify", "--quiet", f"{project.commit}^{{commit}}"], cwd=directory, check=False)
         if not wanted:
             output(["git", "fetch", "--quiet", "origin"], cwd=directory)
             wanted = output(["git", "rev-parse", f"{project.commit}^{{commit}}"], cwd=directory)
